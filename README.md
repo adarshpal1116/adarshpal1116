@@ -1,125 +1,120 @@
 
-<h1 align="center">🚀 LeetCode Solutions</h1>
+<!-- ================= HEADER ================= -->
+
+<h1 align="center">Hey, I'm Adarsh Pal 👋</h1>
+
+<h3 align="center">
+  CSE Student | Developer | Problem Solver
+</h3>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Language-C%2B%2B-7AA2F7?style=for-the-badge&logo=cplusplus&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Platform-LeetCode-F7A41D?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Status-Active-9ECE6A?style=for-the-badge"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Learning+Something+New+Every+Day;Turning+Coffee+Into+Code;Exploring+the+World+of+Technology" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/adarshpal1116">
+    <img src="https://img.shields.io/badge/GitHub-7AA2F7?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/u/adarsh-pal/">
+    <img src="https://img.shields.io/badge/LeetCode-F7A41D?style=for-the-badge&logo=leetcode&logoColor=white"/>
+  </a>
 </p>
 
 ---
 
-## 👨‍💻 About Me
+## 🌌 About Me
 
-Hi! I'm **Adarsh Pal**, a Computer Science Engineering student passionate about programming and problem-solving.
+I'm Adarsh, a Computer Science Engineering student who enjoys building things, solving problems, and exploring new technologies.
 
-- 🎓 B.Tech Computer Science Engineering
-- 💻 Primary Language: C++
-- 🧠 Focus: Data Structures & Algorithms
-- 🚀 Practicing LeetCode problems
-- 🎯 Goal: Improve problem-solving skills and prepare for technical interviews.
+- 🎓 Pursuing B.Tech in Computer Science Engineering.
+- 💻 Interested in Software Development.
+- 🧠 Practicing Data Structures & Algorithms.
+- 🌱 Currently exploring React.js and Machine Learning.
+- 🚀 Interested in building real-world projects.
+- 🎯 Always learning, experimenting and improving.
 
 ---
 
-## 🛠️ Skills & Technologies
+## ⚡ Tech Universe
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,js,react,mysql,git,github,vscode&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/DSA-7AA2F7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/OOP-BB9AF7?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Problem_Solving-9ECE6A?style=flat-square"/>
-  <img src="https://img.shields.io/badge/SQL-7DCFFF?style=flat-square"/>
-</p>
-
 ---
 
-## 📊 LeetCode Statistics
+## 🧩 What I'm Working On
 
-<p align="center">
-  <a href="https://leetcode.com/u/adarsh-pal/">
-    <img src="https://leetcard.jacoblin.cool/adarsh-pal?theme=dark&font=Baloo&ext=heatmap" width="500" alt="LeetCode Statistics"/>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://leetcode.com/u/adarsh-pal/">
-    <img src="https://img.shields.io/badge/Visit_My_LeetCode-Profile-7AA2F7?style=for-the-badge&logo=leetcode&logoColor=white"/>
-  </a>
-</p>
-
----
-
-## 📚 DSA Topics
-
-| Topic | Focus |
+| Area | Current Focus |
 |---|---|
-| Arrays & Strings | Problem Solving |
-| Hashing | Frequency & Lookup |
-| Two Pointers | Optimization |
-| Binary Search | Searching |
-| Linked Lists | Data Structures |
-| Stack & Queue | Linear Structures |
-| Trees & BST | Tree Traversal |
-| Graphs | BFS & DFS |
-| Recursion | Backtracking |
-| Dynamic Programming | Optimization |
-| Greedy Algorithms | Optimal Choices |
+| Programming | C++, Java, Python |
+| Frontend | HTML, CSS, JavaScript, React |
+| Backend | Learning backend development |
+| Problem Solving | DSA and algorithms |
+| Machine Learning | Exploring ML concepts |
+| Database | MySQL |
 
 ---
 
-## 📁 Repository Structure
+## 🚀 Featured Projects
 
-```text
-Leetcode/
-│
-├── README.md
-├── Arrays/
-├── Strings/
-├── Hashing/
-├── Binary_Search/
-├── Linked_List/
-├── Stack_Queue/
-├── Trees/
-├── Graphs/
-├── Recursion/
-├── Backtracking/
-├── Dynamic_Programming/
-└── Greedy/
-```
+### 🔹 SWAPX
+Secure P2P INR ↔ RUB Currency Settlement Network.
+
+A concept for matching users who need opposite currencies through a verified P2P marketplace.
+
+### 🔹 AI Chatbot
+An interactive chatbot using AI APIs with a responsive user interface.
+
+### 🔹 Portfolio Website
+A personal website showcasing projects, skills and developer journey.
 
 ---
 
-## 🎯 My Goals
+## 📊 GitHub Activity
 
-- [ ] Solve 100+ LeetCode problems.
-- [ ] Solve 200+ LeetCode problems.
-- [ ] Solve 300+ LeetCode problems.
-- [ ] Master Data Structures & Algorithms.
-- [ ] Improve time and space complexity analysis.
-- [ ] Prepare for technical interviews.
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=adarshpal1116&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=adarshpal1116&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+</p>
 
 ---
 
-## 🌐 Connect With Me
+## 🏆 My Coding Journey
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=adarshpal1116&theme=tokyonight&hide_border=true"/>
+</p>
+
+---
+
+## 🎯 2026 Goals
+
+- [ ] Become stronger in DSA.
+- [ ] Build industry-ready projects.
+- [ ] Improve full-stack development skills.
+- [ ] Explore AI and Machine Learning.
+- [ ] Contribute to open source.
+- [ ] Prepare for software engineering interviews.
+
+---
+
+## 🤝 Let's Connect
 
 <p align="center">
   <a href="https://github.com/adarshpal1116">
-    <img src="https://img.shields.io/badge/GitHub-Profile-7AA2F7?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GitHub-Profile-7AA2F7?style=for-the-badge&logo=github"/>
   </a>
   <a href="https://leetcode.com/u/adarsh-pal/">
-    <img src="https://img.shields.io/badge/LeetCode-Profile-F7A41D?style=for-the-badge&logo=leetcode&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LeetCode-Profile-F7A41D?style=for-the-badge&logo=leetcode"/>
+  </a>
+  <a href="https://www.linkedin.com/in/adarsh-pal-6b8575334/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-7AA2F7?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>💙 Keep Coding. Keep Learning. Keep Growing.</b>
+  <i>"Great things are built one line of code at a time."</i>
 </p>
 
-<p align="center">
-  ⭐ If you find this repository useful, consider giving it a star!
-</p>
+<h3 align="center">Thanks for visiting! 💙</h3>
